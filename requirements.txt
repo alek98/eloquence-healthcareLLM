@@ -1,0 +1,23 @@
+ipykernel
+langchain[openai]
+langchain-ollama
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+
+python-dotenv
+tqdm
+ipywidgets
+transformers
+accelerate
+datasets
+pandas
+evaluate
+matplotlib
+plotly
+nbformat
+# for metrics
+abs
+nltk
+rouge-score
+bert_score
