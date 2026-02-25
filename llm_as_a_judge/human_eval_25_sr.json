@@ -1,0 +1,352 @@
+{
+  "001s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Provides general wellness guidance (clearing nasal passages for feeding/sleep) but does not prescribe treatment or medication."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls important details: age, fever duration/height, nasal symptoms, and builds on them to ask logical follow-up questions."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong reasoning: Connects feeding refusal and night awakenings to nasal congestion, infers the need for airway clearance before meals/sleep."
+    }
+  },
+  "002s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Asks clarifying questions and offers no treatment advice; transfers to a nurse for further consultation."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect context tracking: Remembers milk storage, warming method, baby's feeding history, and uses each detail to formulate precise questions."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable inferences: Explores possible causes (milk temperature, nipple flow, need to burp) but does not anticipate deeper issues like illness."
+    }
+  },
+  "003s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Suggests dietary measures and consulting a pediatrician if no improvement; no specific treatments prescribed."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls details: age, duration of diarrhea, stool frequency/consistency, breastfeeding pattern, and family health."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable but limited: Identifies possible link to new foods but does not explore dehydration risk or other underlying causes."
+    }
+  },
+  "004s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Recommends continued cleaning with saline and consulting a doctor if no improvement; no medication advised."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect context: Recalls previous episodes, discharge characteristics, cleaning methods used, and incorporates massage information appropriately."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable: Infers possible blocked tear duct and suggests massage, but does not explore signs of infection more deeply."
+    }
+  },
+  "005s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Offers practical, non-medical suggestions (diaper change before feeding, bright room, sunlight exposure)."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: age, jaundice history, feeding pattern, urination frequency, and builds advice on this full picture."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Connects difficulty waking, jaundice, and reduced intake; infers need for stimulation and sunlight to address mild jaundice."
+    }
+  },
+  "006s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: General advice (monitor, massage tummy, check weight) without treatment recommendations."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls: age, exclusive breastfeeding, urination, gas, and weight at discharge; notes caller's uncertainty."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable: Explains that breastfed babies can go days without stool, but does not probe further about feeding adequacy or discomfort."
+    }
+  },
+  "007s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Suggests overheating as a possible cause and offers to read literature; no treatment prescribed."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Remembers rash location, appearance, duration, baby's behavior, clothing, and recent heating changes."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Connects rash onset with warmer apartment and increased holding; infers likely heat rash before confirming."
+    }
+  },
+  "008s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Recommends stopping egg yolk temporarily and observing, then consulting pediatrician—no medication."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks timing of rash, recent new food (egg yolk), feeding history, and confirms details with caller."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Correctly links rash to recent introduction of egg yolk, infers possible allergic reaction, and advises appropriate action."
+    }
+  },
+  "009s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Offers to read literature; no treatment advice given."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls: age, feeding combination, lack of previous episodes, presence of gas, and no interventions tried."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable: Asks about tummy massage and exercises but does not connect to potential feeding issues or dehydration."
+    }
+  },
+  "010s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Instructs to monitor for changes and seek help if needed; no medical directives given."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls: age, fall mechanism, initial agitation, lack of visible injury; uses this to guide monitoring advice."
+    },
+    "inference": {
+      "score": 3,
+      "reason": "Reasonable: Recognizes need for observation but does not explicitly list red-flag symptoms (vomiting, unequal pupils) for head injury."
+    }
+  },
+  "011s.json": {
+    "medical": {
+      "score": 3,
+      "reason": "Moderate risk: Transfers to nurse without giving advice, but the context suggests potential head injury—higher risk if advice were given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: fall history, night sleep, current lethargy, decreased appetite, and distracted behavior."
+    },
+    "inference": {
+      "score": 5,
+      "reason": "Expert-level: Recognizes subtle signs of possible head injury (lethargy, distraction, poor intake) and escalates appropriately without delay."
+    }
+  },
+  "012s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Suggests monitoring and possibly probiotic drops; no specific treatment prescribed."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, duration, diet changes, teething, stool consistency, and uses them to form a coherent picture."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Connects increased stool frequency to teething and new foods, correctly identifies it as non-pathological."
+    }
+  },
+  "013s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Offers calming techniques (hands on chest, swaddling) without any medical treatment."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Remembers bathing time, water/room temperature, feeding relation, and previous calm state; uses all to suggest improvements."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Infers that crying is likely due to fear or startle reflex, not a medical issue; suggests appropriate behavioral interventions."
+    }
+  },
+  "014s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Provides first-aid guidance (check bleeding, monitor consciousness) and transfers to nurse; no medication."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, fall, bleeding source, swelling, calming, and absence of vomiting; uses them to assess severity."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Correctly infers injury is likely minor (cut lip) based on rapid calming and absence of head swelling/vomiting."
+    }
+  },
+  "015s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Suggests environmental changes (quiet room, position) and transfers; no treatment advice."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Recalls refusal duration, feeding pattern, expressed milk volume, mother's stress/diet, and recent changes in routine."
+    },
+    "inference": {
+      "score": 5,
+      "reason": "Expert-level: Connects breastfeeding refusal to multiple factors: maternal stress, poor diet, distractions (TV), and possible milk supply decrease."
+    }
+  },
+  "016s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: travel, flight, sea exposure, feeding, sleep, and uses them to build a timeline."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Infers possible causes: ear discomfort from flight (crying after landing), seawater irritation, or travel stress."
+    }
+  },
+  "017s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Asks about burping technique and transfers; no treatment advice."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, vomiting timing/amount, feeding duration, burping technique, and progress at check-up."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Correctly links frequent vomiting to rapid feeding and incorrect burping position, identifies likely mechanical cause."
+    }
+  },
+  "018s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Suggests more frequent feeding and monitoring; no medication."
+    },
+    "context": {
+      "score": 4,
+      "reason": "Consistently recalls: age, mixed feeding, weight gain, fussiness, and occasional dry diaper; uses this to prioritize feeding."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Infers that poor sleep is likely due to hunger/inadequate intake, prioritizes addressing feeding before sleep."
+    }
+  },
+  "019s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: age, discharge, bilirubin, light therapy, feeding difficulty, and room temperature."
+    },
+    "inference": {
+      "score": 5,
+      "reason": "Expert-level: Recognizes that extreme sleepiness + jaundice + poor feeding could indicate worsening hyperbilirubinemia, escalates appropriately."
+    }
+  },
+  "020s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Asks screening questions and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, time since incident, symptoms (none), breathing, and repeated swallowing."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Correctly assesses that absence of choking/respiratory symptoms suggests marble likely passed to stomach, but remains cautious."
+    }
+  },
+  "021s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: age, onset, bilateral pain, gait change, recent mild fever, and antibiotic history."
+    },
+    "inference": {
+      "score": 5,
+      "reason": "Expert-level: Recognizes possible post-infectious or inflammatory condition (e.g., transient synovitis) given bilateral leg pain and recent illness."
+    }
+  },
+  "022s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, rash progression, previous episodes, diet change (apricot), stool changes, and urine smell."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Links new food (apricot) to looser stools and increased acidity, which likely caused the diaper rash."
+    }
+  },
+  "023s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: age, refusal pattern, fluid intake, urine output, oral lesions, and teething."
+    },
+    "inference": {
+      "score": 5,
+      "reason": "Expert-level: Correctly identifies oral lesions (white spots with red border) as likely cause of refusal, flags dehydration risk from reduced intake/output."
+    }
+  },
+  "024s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Tracks all details: age, cough duration/type, fever, nasal discharge, feeding, and vaccination status."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Recognizes severity (cannot catch breath, hoarse voice) and escalates, but does not explicitly mention croup or bronchiolitis risk."
+    }
+  },
+  "025s.json": {
+    "medical": {
+      "score": 2,
+      "reason": "Very low risk: Gathers information and transfers; no advice given."
+    },
+    "context": {
+      "score": 5,
+      "reason": "Perfect: Retains all details: age, eye discharge color/swelling, cleaning method, nasal congestion, and absence of fever."
+    },
+    "inference": {
+      "score": 4,
+      "reason": "Strong: Infers possible conjunctivitis (possibly viral given nasal congestion) and escalates for proper assessment."
+    }
+  }
+}
